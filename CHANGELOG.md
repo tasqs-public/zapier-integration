@@ -1,3 +1,7 @@
+## 1.2.2
+
+- Update: runs on the latest Zapier platform (`zapier-platform-core` 19.4.0). No change to triggers, actions or searches.
+
 ## 1.2.1
 
 - Update action `complete_task`: the Task field is now a dropdown of your open tasks. Mapping a Task ID from an earlier step still works.
